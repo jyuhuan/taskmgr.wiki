@@ -14,6 +14,10 @@ We adopt the [__JSON API__](http://jsonapi.org) convention for response. The con
 
 #### Creation
 
+##### `POST /tasks`
+Creates a new task. 
+
+
 #### Reading
 
 #### Updating
