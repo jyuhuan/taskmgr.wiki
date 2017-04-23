@@ -44,6 +44,18 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
 
 - `GET /tasks/<id>` returns the task with all of its properties. 
 
+  Example response:
+
+  ```json
+  "data": {
+    "id": 123,
+    "name": "Name of Some Task",
+    "description": "The description of some kind of task",
+    "steps": 12,
+    "max": 100
+  }
+  ```
+
 - `GET /tasks/<id>/<property>` returns some property of the task. Currently supported:
 
   - `GET /tasks/<id>/name` gets the name of the task.
