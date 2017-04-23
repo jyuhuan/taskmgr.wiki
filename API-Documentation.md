@@ -31,7 +31,15 @@ We adopt the [__JSON API__](http://jsonapi.org) convention for response. The con
   
 
 #### Updating
-General methods for the properties
+
+- `PUT /tasks/<id>` modifies a current task with the given `id`. The properties to modify and their new values should be specified in the request body.
+
+- `PUT /tasks/<id>/<property>` modifies a specific `property` of the task with the given `id`. Currently support:
+
+  - `PUT /tasks/<id>/name` sets the name of the task.
+  - `PUT /tasks/<id>/description` sets the description of the task.
+  - `PUT /tasks/<id>/steps` sets the current number of steps of the task. 
+  - `PUT /tasks/<id>/max` sets the maximum number of steps in the task.
 
 #### Deletion
 Deleting a task is not currently supported. Ideally, it would be something of the following form:
