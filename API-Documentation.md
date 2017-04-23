@@ -59,6 +59,10 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
 - `GET /tasks/<id>/<property>` returns some property of the task. Currently supported:
 
   - `GET /tasks/<id>/name` gets the name of the task.
+    ```json
+    "data": "Name of Some Task"
+    ```
+
   - `GET /tasks/<id>/description` gets the description of the task.
   - `GET /tasks/<id>/steps` gets the current number of steps of the task. 
   - `GET /tasks/<id>/max` gets the maximum number of steps in the task.
