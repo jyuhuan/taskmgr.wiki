@@ -4,11 +4,13 @@ This page summarizes the most frequently used APIs provided by the TaskMgr serve
 
 > __Example__
 > 
+> Assume the server is run on `localhost` at port `3000`. 
+> 
 > To create a new task
 >
 > Create a new task named "New Task" which has 100 as the maximum number of steps: 
-
-> `POST /tasks/` with `{ name: "New Task", max: 100 }` as body.
+> 
+> `POST http://localhost:3000/tasks/` with `{ name: "New Task", max: 100 }` as body.
 > 
 
 ### Responses
