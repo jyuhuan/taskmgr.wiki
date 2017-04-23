@@ -3,11 +3,25 @@
 This page summarizes the most frequently used APIs provided by the TaskMgr server. All APIs can be accessed at the route `hostname:port/task/`.  
 
 ### Responses
-We adopt the [__JSON API__](http://jsonapi.org) convention for response. The content type should be  __application/vnd.api+json__.
-
 #### Success Message
+```json
+{
+  "status": "success",
+  "data": { "name": "Name of Some Task" }
+}
+```
 
-#### Error Messages
+The exact format of the `data` field varies with each method. 
+
+#### Failure Messages
+```json
+{
+  "status": "failure",
+  "code": 1
+}
+```
+
+The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` in the client. We use error code to avoid sending strings repeatedly. 
 
 
 ### Task CRUD
@@ -45,4 +59,3 @@ We adopt the [__JSON API__](http://jsonapi.org) convention for response. The con
 Deleting a task is not currently supported. Ideally, it would be something of the following form:
 
 `DELETE /tasks/<id>`
-
