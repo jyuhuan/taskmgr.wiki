@@ -5,12 +5,29 @@ This page summarizes the most frequently used APIs provided by the TaskMgr serve
 > __Example__
 > 
 > Assume the server is run on `localhost` at port `3000`. 
-> 
-> To create a new task
 >
 > Create a new task named "New Task" which has 100 as the maximum number of steps: 
 > 
 > `POST http://localhost:3000/tasks/` with `{ name: "New Task", max: 100 }` as body.
+>
+> The number of steps in the task will be initialized to 0 automatically. The return message should be
+>
+> ```json
+> { 
+>   "status": "success", 
+>   "data": 123
+> }
+> ```
+> 
+> Which means that our task is created successfully, and its ID is `123`. 
+>
+> To update the progress to 5 steps:
+>
+> `PUT http://localhost:3000/tasks/123/progress` with `{ val: 5 }` as body.
+>
+> To mark the task as done:
+>
+> `PUT http://localhost:3000/tasks/123/done` with `{ val: true }` as body. 
 > 
 
 ### Responses
@@ -44,9 +61,7 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
   Example response:
 
   ```json
-  "data": {
-    "id": 123
-  }
+  "data": 123
   ```
 
   The integer `123` is the ID of the newly created task. 
