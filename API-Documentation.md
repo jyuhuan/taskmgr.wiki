@@ -29,6 +29,14 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
 #### Creation
 
 - `POST /tasks` creates a new task. The ID of the new task will be returned. The properties of the task can be set by putting key-value pairs (such as `{ name: "My New Task" }`) in the POST request body. 
+  
+  > __ Response Example __
+  > 
+  > ```json
+  > "data": {
+  >   "id": 123
+  > }
+  > ```
 
 
 #### Reading
