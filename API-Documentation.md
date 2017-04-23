@@ -112,6 +112,9 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
     ```
 
   - `GET /tasks/<id>/done` gets whether the progress is done. Returns true if `steps` is equal to `max`. Otherwise, this will return false. 
+    ```json
+    "data": true
+    ```
 
 #### Updating
 
