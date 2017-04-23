@@ -23,11 +23,11 @@ We adopt the [__JSON API__](http://jsonapi.org) convention for response. The con
 
 - `GET /tasks/<id>/<property>` returns some property of the task. Currently supported:
 
-  - `GET /tasks/<id>/name`
-  - `GET /tasks/<id>/description`
-  - `GET /tasks/<id>/progress`
-  - `GET /tasks/<id>/steps`
-  - `GET /tasks/<id>/max`
+  - `GET /tasks/<id>/name` gets the name of the task.
+  - `GET /tasks/<id>/description` gets the description of the task.
+  - `GET /tasks/<id>/steps` gets the current number of steps of the task. 
+  - `GET /tasks/<id>/max` gets the maximum number of steps in the task.
+  - `GET /tasks/<id>/progress` gets the computed progress of the task as a real number between 0 and 1, which equals to `steps` divided by `max`. 
   
 
 #### Updating
