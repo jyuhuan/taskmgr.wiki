@@ -64,10 +64,24 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
     ```
 
   - `GET /tasks/<id>/description` gets the description of the task.
+    ```json
+    "data": "The description of some kind of task"
+    ```
+
   - `GET /tasks/<id>/steps` gets the current number of steps of the task. 
+    ```json
+    "data": 12
+    ```
+
   - `GET /tasks/<id>/max` gets the maximum number of steps in the task.
+    ```json
+    "data": 100
+    ```
+
   - `GET /tasks/<id>/progress` gets the computed progress of the task as a real number between 0 and 1, which equals to `steps` divided by `max`. 
-  
+    ```json
+    "data": 0.12
+    ```
 
 #### Updating
 
