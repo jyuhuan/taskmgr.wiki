@@ -1,6 +1,6 @@
 ## Overview
 
-This page summarizes the most frequently used APIs provided by the TaskMgr server. All APIs can be accessed at the route `hostname:port/task/xxx`. 
+This page summarizes the most frequently used APIs provided by the TaskMgr server. All APIs can be accessed at the route `hostname:port/tasks/xxx`. 
 
 > __Example__
 > 
