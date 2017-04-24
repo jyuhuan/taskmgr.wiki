@@ -70,9 +70,35 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
 
 ### Reading
 
-- `GET /tasks/<id>` returns the task with all of its properties. 
+- `GET /tasks/` returns the list of tasks.
 
-  Example response:
+  ```json
+  "data": [
+    {
+      "id": 1,
+      "name": "Some Task",
+      "description": "The description of Some Task",
+      "steps": 12,
+      "max": 100
+    },
+    {
+      "id": 2,
+      "name": "Task Blah",
+      "description": "The description of Task Blah",
+      "steps": 432,
+      "max": 10000
+    },
+    {
+      "id": 3,
+      "name": "My Task",
+      "description": "The description of My Task",
+      "steps": 4,
+      "max": 5
+    }
+  ]
+  ```
+
+- `GET /tasks/<id>` returns the task with all of its properties. 
 
   ```json
   "data": {
