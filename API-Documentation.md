@@ -32,8 +32,8 @@ This page summarizes the most frequently used APIs provided by the TaskMgr serve
 > This sets the `steps` of the task to `max`. 
 > 
 
-### Responses
-#### Success Message
+## Responses
+### Success Message
 ```json
 {
   "status": "success",
@@ -43,7 +43,7 @@ This page summarizes the most frequently used APIs provided by the TaskMgr serve
 
 The exact format of the `data` field varies with each method. 
 
-#### Failure Messages
+### Failure Messages
 ```json
 {
   "status": "failure",
@@ -54,9 +54,9 @@ The exact format of the `data` field varies with each method.
 The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` in the client. We use error code to avoid sending strings repeatedly. 
 
 
-### Task CRUD
+## Task CRUD
 
-#### Creation
+### Creation
 
 - `POST /tasks` creates a new task. The ID of the new task will be returned. The properties of the task can be set by putting key-value pairs (such as `{ name: "My New Task" }`) in the POST request body. 
   
@@ -68,7 +68,7 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
 
   The integer `123` is the ID of the newly created task. 
 
-#### Reading
+### Reading
 
 - `GET /tasks/<id>` returns the task with all of its properties. 
 
@@ -116,7 +116,7 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
     "data": true
     ```
 
-#### Updating
+### Updating
 
 - `PUT /tasks/<id>` modifies a current task with the given `id`. The properties to modify and their new values should be specified in the request body.
 
@@ -128,7 +128,7 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
   - `PUT /tasks/<id>/max` sets the maximum number of steps in the task.
   - `PUT /tasks/<id>/done` marks the task as done. This sets `steps` to be the same value as `max`.
 
-#### Deletion
+### Deletion
 Deleting a task is not currently supported. Ideally, it would be something of the following form:
 
 `DELETE /tasks/<id>`
