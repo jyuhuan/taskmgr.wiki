@@ -70,7 +70,7 @@ The meaning of the code can be obtained by calling `TaskMgr.errorMessageOf(1)` i
 
 ### Reading
 
-- `GET /tasks/` returns the list of tasks.
+- `GET /tasks` returns the list of tasks.
 
   ```json
   "data": [
